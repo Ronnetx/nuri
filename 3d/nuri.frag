@@ -46,7 +46,7 @@ vec2 head(vec3 w){
  ln=min(ln,max(length(vec2(p.x,p.y+.135>0.?p.y+.135:(p.y+.205<0.?p.y+.205:0.)))-.006,.36-p.z));
  d=smax(d,-ln,.014);
  float mo=ell(p-vec3(0,-.212-uMouth*.045,.50),vec3(.045+.05*uMouth,.004+.075*uMouth,.17)); 
- vec2 r=vec2(d,FUR); if(uMouth>.02){ r.x=smax(d,-mo,.012); r=U(r,vec2(max(ell(p-vec3(0,-.23,.30),vec3(.15,.13,.24)),-mo-.006),MOUTH)); }
+ vec2 r=vec2(d,FUR); if(uMouth>.02){ r.x=smax(d,-mo,.012); r=U(r,vec2(max(d+.012,-mo-.006),MOUTH)); }
  // kulaklar
  vec3 q=s-vec3(.30,.27,-.03); q.xy=R(.24+.03*sg)*q.xy; vec3 qz=q*vec3(1,1,1.7);
  float ear=cap(qz,vec3(0),vec3(0,.50,-.02),.185,.012)/1.35;

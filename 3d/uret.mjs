@@ -15,7 +15,7 @@ try {
   if (!video) { await writeFile(cikti, await kare(a[3] ? JSON.parse(a[3]) : {}, 0)); console.log('çizildi', Date.now() - z, 'ms'); }
   else {
     const { SURE, FPS, poz } = await import(pathToFileURL(join(process.cwd(), a[0])).href), K = Math.round(SURE * FPS);
-    const f = spawn(join(B, '../../parcalar/ffmpeg-9.1/ffmpeg.exe'), ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-', '-vf', 'hqdn3d=2.5:2:5:5', '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', cikti], { stdio: ['pipe', 'inherit', 'inherit'] }), bitti = new Promise((r) => f.on('close', r));
+    const f = spawn(join(B, '../../parcalar/ffmpeg-9.1/ffmpeg.exe'), ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-', '-vf', 'hqdn3d=2.5:2:5:5', '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', cikti], { stdio: ['pipe', 'inherit', 'inherit'] }), bitti = new Promise((r) => f.on('close', r));
     for (let i = 0; i < K; i++) { const b = await kare(poz(i / FPS), i * 101); if (!f.stdin.write(b)) await new Promise((r) => f.stdin.once('drain', r)); if (i % 12 === 0) console.log(`${i}/${K}`, Math.round((Date.now() - z) / (i + 1)), 'ms/kare'); }
     f.stdin.end(); console.log('bitti', await bitti);
   }
