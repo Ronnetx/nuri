@@ -1,0 +1,43 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV
+Style: A,Segoe UI Black,84,&H00FFFFFF,&H00201A18,&H80000000,0,1,8,3,2,60,60,440
+
+[Events]
+Format: Layer,Start,End,Style,Text
+Dialogue: 0,0:00:00.40,0:00:01.28,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Cebin titredi.
+Dialogue: 0,0:00:01.28,0:00:01.72,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Baktın,
+Dialogue: 0,0:00:01.72,0:00:02.99,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}kimse yazmamış.
+Dialogue: 0,0:00:02.99,0:00:03.91,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Bugün dükkânda bir
+Dialogue: 0,0:00:03.91,0:00:05.17,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}misafirimiz var.
+Dialogue: 0,0:00:05.17,0:00:06.66,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Ve bu {\c&H3FC8FF&}sizsiniz.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.66,0:00:07.58,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Mesaj beklemiyorum
+Dialogue: 0,0:00:07.58,0:00:07.90,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}der,
+Dialogue: 0,0:00:07.90,0:00:08.70,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}telefonu elinden
+Dialogue: 0,0:00:08.70,0:00:09.57,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}bırakmaz.
+Dialogue: 0,0:00:09.57,0:00:09.97,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Aldım,
+Dialogue: 0,0:00:09.97,0:00:10.38,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}evirdim,
+Dialogue: 0,0:00:10.38,0:00:10.97,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}çevirdim.
+Dialogue: 0,0:00:10.97,0:00:12.31,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Telefon sapasağlam.
+Dialogue: 0,0:00:12.31,0:00:13.31,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Bunun bir adı var:
+Dialogue: 0,0:00:13.31,0:00:14.84,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3FC8FF&}hayalet titreşim.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.84,0:00:15.80,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}O kadar alışmışsın
+Dialogue: 0,0:00:15.80,0:00:16.12,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ki,
+Dialogue: 0,0:00:16.12,0:00:17.04,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}titremeyen telefonu
+Dialogue: 0,0:00:17.04,0:00:18.30,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}titredi sanıyorsun.
+Dialogue: 0,0:00:18.30,0:00:19.06,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Telefonu kutuya
+Dialogue: 0,0:00:19.06,0:00:19.54,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}koydum,
+Dialogue: 0,0:00:19.54,0:00:20.94,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}kapağını kapattım.
+Dialogue: 0,0:00:20.94,0:00:21.94,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Tam o sırada benim
+Dialogue: 0,0:00:21.94,0:00:23.16,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}cebim titredi.
+Dialogue: 0,0:00:23.16,0:00:23.60,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Baktım,
+Dialogue: 0,0:00:23.60,0:00:24.72,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}kimse yazmamış.
+Dialogue: 0,0:00:25.12,0:00:25.92,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Şimdi aklına biri
+Dialogue: 0,0:00:25.92,0:00:26.60,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}geldiyse,
+Dialogue: 0,0:00:26.60,0:00:27.56,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}bunu {\c&H3FC8FF&}ona gönder.{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.56,0:00:28.44,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Telefonu bu sefer
+Dialogue: 0,0:00:28.44,0:00:29.52,A,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}gerçekten titresin.

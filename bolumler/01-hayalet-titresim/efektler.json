@@ -1,0 +1,14 @@
+{ "muzik": 0.17, "vurgu": ["hayalet titreşim.", "sizsiniz.", "ona gönder."],
+  "efektler": [
+    { "an": 0.12, "ses": "titresim", "guc": 0.5 }, { "an": "0.2-0.05", "ses": "vuh", "guc": 0.16 }, { "an": "0.4-0.05", "ses": "tik", "guc": 0.3 },
+    { "an": "1.0-0.22", "ses": "vuh", "guc": 0.22 }, { "an": "1.3-0.1", "ses": "hisir", "guc": 0.2, "yon": 0.4 },
+    { "an": "2.0-0.1", "ses": "vuh", "guc": 0.42 }, { "an": "2.2", "ses": "carpma", "guc": 0.3, "yon": 0.2 },
+    { "an": "3.1", "ses": "tik", "guc": 0.18, "yon": 0.5 }, { "an": "3.1+0.22", "ses": "tik", "guc": 0.18, "yon": 0.5 }, { "an": "3.1+0.4", "ses": "tik", "guc": 0.18, "yon": 0.5 }, { "an": "3.4", "ses": "tik", "guc": 0.18, "yon": 0.5 }, { "an": "3.4+0.2", "ses": "tik", "guc": 0.18, "yon": 0.5 },
+    { "an": "4.0-0.08", "ses": "vuh", "guc": 0.26 }, { "an": "4.1", "ses": "vuh", "guc": 0.2, "ayar": { "s": 0.26 } }, { "an": "4.2", "ses": "vuh", "guc": 0.2, "ayar": { "s": 0.26, "yukari": false } }, { "an": "4.4", "ses": "karton", "guc": 0.3, "ayar": { "f": 210 } },
+    { "an": "5.4-0.12", "ses": "pat", "guc": 0.4, "yon": -0.4 }, { "an": "5.4", "ses": "hayalet", "guc": 0.26, "yon": -0.4 },
+    { "an": "6.4", "ses": "hayalet", "guc": 0.15, "yon": 0.5 }, { "an": "6.6", "ses": "yay", "guc": 0.28, "yon": 0.3 },
+    { "an": "7.2+0.2", "ses": "karton", "guc": 0.5 }, { "an": "7.2+0.12", "ses": "vuh", "guc": 0.3, "ayar": { "yukari": false } }, { "an": "7.4-0.1", "ses": "hisir", "guc": 0.3 }, { "an": "7.4+0.16", "ses": "karton", "guc": 0.7, "ayar": { "f": 95 } },
+    { "an": "8.0-0.32", "ses": "titresim", "guc": 0.5 }, { "an": "8.0-0.28", "ses": "yay", "guc": 0.3 }, { "an": "8.0+0.04", "ses": "adim", "guc": 0.5 },
+    { "an": "9.1-0.1", "ses": "pat", "guc": 0.2, "yon": 0.5 }, { "an": "9.2+0.1", "ses": "hisir", "guc": 0.16 },
+    { "an": "10.4-0.1", "ses": "vuh", "guc": 0.2 }, { "an": "10.7-0.05", "ses": "vuh", "guc": 0.16 }, { "an": "10.11+0.1", "ses": "titresim", "guc": 0.45 }, { "an": "10.11+0.3", "ses": "zil", "guc": 0.4 }, { "an": "10.11+0.05", "ses": "pat", "guc": 0.2, "yon": 0.5 }
+  ] }

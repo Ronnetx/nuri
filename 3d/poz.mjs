@@ -9,10 +9,13 @@ export const DINLENME = {
   bas: [0, 2.77, 0.1], basDon: [0.16, 0.1, 0.09], bakis: [0.12, -0.1], kapak: 0.05, kas: -0.012, agiz: 0, dudak: 1,
   dirsekSol: [0.6, 1.5, -0.12], elSol: [0.5, 1.09, 0.17], yonSol: [-0.35, -1, 0.1],
   dirsekSag: [-0.56, 1.47, 0.02], elSag: [-0.36, 1.78, 0.42], yonSag: [0.3, 0.85, 0.3],
-  tel: [-0.27, 1.9, 0.45], telDon: [2.75, -0.35, -0.12], nefes: 0, kuyruk: 0, isik: 0,
+  tel: [-0.27, 1.9, 0.45], telDon: [2.75, -0.35, -0.12], nefes: 0, kuyruk: 0, isik: 0, kok: [0, 0, 0, 0], kutu: [0, 0, 0, -1], hayalet: [0, 0, 0, 0], sn: 0,
+  misafir: [0, -10, 0, 0], mBasDon: [0, 0, 0], mBakis: [0, 0], mKapak: 0.25, mAgiz: 0, mKas: 0, odakNokta: null,
+  mDirsekSol: [0.5, 1.42, -0.1], mElSol: [0.45, 1.0, 0.1], mYonSol: [-0.1, -1, 0.1], mDirsekSag: [-0.5, 1.42, -0.1], mElSag: [-0.45, 1.0, 0.1], mYonSag: [0.1, -1, 0.1],
 };
 export function duzen(p = {}) {
   const d = { ...DINLENME, ...p };
-  return { uCam: d.kam, uTgt: d.hedef, uFov: d.mercek, uFocus: Math.hypot(d.kam[0] - d.bas[0], d.kam[1] - d.bas[1], d.kam[2] - 0.45), uAper: d.bulanik, uHeadPos: d.bas, uHeadRot: mat(...d.basDon), uLook: d.bakis, uLid: d.kapak, uBrow: d.kas, uMouth: d.agiz, uFrown: d.dudak,
-    uElb: [...d.dirsekSol, ...d.dirsekSag], uHand: [...d.elSol, ...d.elSag], uHdir: [...birim(d.yonSol), ...birim(d.yonSag)], uPhPos: d.tel, uPhRot: mat(...d.telDon), uBreath: d.nefes, uTail: d.kuyruk, uRing: d.isik, uTime: 0 };
+  const od = d.odakNokta ?? [d.bas[0] + d.kok[0], d.bas[1] + d.kok[1], d.kok[2] + 0.45];
+  return { uKok: d.kok, uKutu: d.kutu, uGhost: d.hayalet, uGuest: d.misafir, uGHead: mat(...d.mBasDon), uGLook: d.mBakis, uGLid: d.mKapak, uGMouth: d.mAgiz, uGBrow: d.mKas, uGElb: [...d.mDirsekSol, ...d.mDirsekSag], uGHand: [...d.mElSol, ...d.mElSag], uGHdir: [...birim(d.mYonSol), ...birim(d.mYonSag)], uCam: d.kam, uTgt: d.hedef, uFov: d.mercek, uFocus: Math.hypot(...d.kam.map((v, i) => v - od[i])), uAper: d.bulanik, uHeadPos: d.bas, uHeadRot: mat(...d.basDon), uLook: d.bakis, uLid: d.kapak, uBrow: d.kas, uMouth: d.agiz, uFrown: d.dudak,
+    uElb: [...d.dirsekSol, ...d.dirsekSag], uHand: [...d.elSol, ...d.elSag], uHdir: [...birim(d.yonSol), ...birim(d.yonSag)], uPhPos: d.tel, uPhRot: mat(...d.telDon), uBreath: d.nefes, uTail: d.kuyruk, uRing: d.isik, uTime: d.sn };
 }

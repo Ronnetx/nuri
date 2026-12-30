@@ -3,3 +3,11 @@
 *.m4a
 *.mp4
 .env
+/ses/ortam/
+/ses/model/
+/ses/cikti/
+sahneler-*/
+__pycache__/
+*.log
+/3d/cikti/s/
+/3d/cikti/kontrol.png

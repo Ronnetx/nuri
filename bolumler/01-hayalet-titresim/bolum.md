@@ -1,6 +1,6 @@
 # 1. bölüm: Hayalet titreşim
 
-Durum: taslak, metin onay bekliyor.
+Durum: ilk 3D sürüm. Ses EMA Lightning ile üretildi (Nuri için kalınlaştırıldı), efektler ve müzik `ses/efekt.py` ile hesaplandı.
 Mekân: Nuri'nin telefon ve radyo tamirhanesi. Misafir: izleyicinin kendisi (kıvırcık saçlı, pijamalı, uykulu biri).
 
 | # | Söz | Görüntü ve hareket | Kamera |

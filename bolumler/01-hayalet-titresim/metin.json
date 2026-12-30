@@ -1,0 +1,14 @@
+{ "hiz": 1.07, "perde": 0.69, "renk": 0.84, "bas": 0.4, "son": 0.6,
+  "satirlar": [
+    { "soz": "Cebin titredi. Baktın, kimse yazmamış.", "ara": 0.4 },
+    { "soz": "Bugün dükkânda bir misafirimiz var.", "ara": 0.3 },
+    { "soz": "Ve bu sizsiniz.", "ara": 0.5 },
+    { "soz": "Mesaj beklemiyorum der, telefonu elinden bırakmaz.", "ara": 0.3 },
+    { "soz": "Aldım, evirdim, çevirdim. Telefon sapasağlam.", "ara": 0.35 },
+    { "soz": "Bunun bir adı var: hayalet titreşim.", "ara": 0.5 },
+    { "soz": "O kadar alışmışsın ki, titremeyen telefonu titredi sanıyorsun.", "ara": 0.3 },
+    { "soz": "Telefonu kutuya koydum, kapağını kapattım.", "ara": 0.45 },
+    { "soz": "Tam o sırada benim cebim titredi.", "ara": 0.4 },
+    { "soz": "Baktım, kimse yazmamış.", "ara": 0.6 },
+    { "soz": "Şimdi aklına biri geldiyse, bunu ona gönder. Telefonu bu sefer gerçekten titresin." }
+  ] }
